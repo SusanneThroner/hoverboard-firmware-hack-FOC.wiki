@@ -9,4 +9,7 @@
 * BAT_CALIB_REAL_VOLTAGE = 4050
 * BAT_CALIB_ADC = 1533
 * BAT_CELLS = 10
+
+*Debug:*
+* #define DEBUG_SERIAL_ASCII enabled if VARIANT_TRANSPOTTER chosen
 ``
