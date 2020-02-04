@@ -1,0 +1,12 @@
+# Settings within `Inc/config.h` file:
+
+## Input:
+* ADC input variant is chosen via `#define VARIANT_ADC` 
+
+
+## Battery calibration settings:
+* Why PWM deadtime from 48 to 32
+* BAT_CALIB_REAL_VOLTAGE = 4050
+* BAT_CALIB_ADC = 1533
+* BAT_CELLS = 10
+``
