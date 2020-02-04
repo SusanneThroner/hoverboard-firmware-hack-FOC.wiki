@@ -12,4 +12,5 @@
 
 *Debug:*
 * #define DEBUG_SERIAL_ASCII enabled if VARIANT_TRANSPOTTER chosen
+* DEBUG_SERIAL_USART3 for ADC Input
 ``
