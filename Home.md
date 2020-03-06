@@ -1,4 +1,23 @@
+# Most important/used stuff
+
+Mainboard STM32 Pinout picture: https://raw.githubusercontent.com/NiklasFauth/hoverboard-firmware-hack/master/pinout.png
+
+Build software
+
+> make
+
+Flashing
+
+> st-flash --reset write build/hover.bin 0x8000000
+
+Unlock (first time of flashing only)
+
+> openocd -f interface/stlink-v2.cfg -f target/stm32f1x.cfg -c init -c "reset halt" -c "stm32f1x unlock 0"
+
 Settings for modified bobbycar having one (or two) hoverboards as wheels and controlled by a single xbox trigger acting as gas lever.
+
+If something went wrong check Niklas' page: https://github.com/NiklasFauth/hoverboard-firmware-hack
+
 
 ## Settings within `Inc/config.h` file:
 
